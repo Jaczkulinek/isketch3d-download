@@ -14,6 +14,7 @@ Desktopový 3D editor herních assetů pro Windows. Kreslíš a vytahuješ tvary
 - **Materiály:** knihovna (dřevo, kov, beton, látky…), vrstvy s maskami pro odřené hrany, špínu a praskliny, low-poly palety.
 - **Pro hry:** UV editor, zapékání z high poly, LODy, kolize, kontrola assetu před exportem.
 - **Export podle enginu:** Unreal a Unity dostanou FBX, Godot glTF, vždy s texturami ve správném formátu.
+- **Import:** FBX s materiály a texturami, dále glTF, OBJ a STL.
 - **AI v aplikaci:** napiš Claude nebo ChatGPT, co má vymodelovat, a pracuje přímo ve tvé scéně. Stačí předplatné, které už máš. Bez AI funguje všechno ostatní.
 - **Čeština i angličtina**, vlastní zkratky, ovládání Isketch nebo Industry Compatible.
 

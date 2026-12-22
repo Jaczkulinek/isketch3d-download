@@ -25,6 +25,8 @@ Isketch3D runs the assistant's official program in the background, Claude Code o
 
 Dimensions and purpose help. Drag a sketch or a photo into the chat, or paste it with `Ctrl+V`.
 
+File paths in the answers are links: a click opens the folder with the file selected.
+
 ## What the AI may do
 
 - Use Isketch3D tools, nothing else on your computer.

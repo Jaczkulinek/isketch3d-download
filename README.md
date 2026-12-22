@@ -14,6 +14,7 @@ A desktop 3D editor for game assets on Windows. You draw and pull shapes much li
 - **Materials:** a library (wood, metal, concrete, fabrics…), layers with masks for worn edges, dirt and cracks, low-poly palettes.
 - **For games:** UV editor, baking from high poly, LODs, collisions, asset check before export.
 - **Export per engine:** Unreal and Unity get FBX, Godot gets glTF, always with textures in the right format.
+- **Import:** FBX with materials and textures, plus glTF, OBJ and STL.
 - **AI in the app:** tell Claude or ChatGPT what to model and it works right in your scene. The subscription you already have is enough. Everything else works without AI.
 - **English and Czech**, custom shortcuts, Isketch or Industry Compatible controls.
 

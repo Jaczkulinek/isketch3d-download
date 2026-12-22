@@ -25,6 +25,8 @@ Isketch3D na pozadí spouští oficiální program daného asistenta, Claude Cod
 
 Pomáhá napsat rozměry a účel. Skicu nebo fotku přetáhni do chatu, nebo vlož `Ctrl+V`.
 
+Cesty k souborům v odpovědích jsou odkazy: klik otevře složku a soubor v ní označí.
+
 ## Co AI smí
 
 - Používat nástroje Isketch3D, nic jiného v počítači.

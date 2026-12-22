@@ -40,6 +40,12 @@ Type a dimension any time while using a tool, with no need to click anywhere. `1
 
 See and change all of them in **View → Keyboard Shortcuts…**
 
+## Importing a model
+
+Drag a `.fbx`, `.glb`, `.obj` or `.stl` file into the window, or choose **File → Import (fbx, glb, obj, stl)…**
+
+FBX comes in with its parts, UVs, materials and textures. Keep the texture images in the same folder as the model or in a `textures` subfolder. If one is missing, the app names it. Skeletons and animation are not imported. From glTF, OBJ and STL only the shape is imported for now.
+
 ## Good to know
 
 - **A group** keeps a shape together. Anything outside a group merges with its surroundings. Double-click opens a group, `Esc` closes it.
