@@ -39,4 +39,4 @@ The app keeps a backup as you work. If it crashes or the power goes out, it offe
 
 ## Updates
 
-When a new version is out, the app says so after starting and offers **Install**. Nothing is installed without your confirmation, and you can turn the check off. Your files, settings and library stay.
+After starting, the app looks on GitHub for a new version. If there is one, it offers **Install**. Nothing is installed without your confirmation, and you can turn the check off. Your files, settings and library stay.

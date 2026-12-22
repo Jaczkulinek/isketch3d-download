@@ -39,4 +39,4 @@ Aplikace průběžně ukládá zálohu. Když spadne nebo vypadne proud, při da
 
 ## Aktualizace
 
-Když vyjde nová verze, aplikace to po spuštění oznámí a nabídne **Instalovat**. Nic se neinstaluje bez tvého potvrzení a kontrolu jde vypnout. Tvoje soubory, nastavení a knihovna zůstanou.
+Po spuštění se aplikace podívá na GitHub, jestli vyšla nová verze. Když ano, nabídne **Instalovat**. Nic se neinstaluje bez tvého potvrzení a kontrolu jde vypnout. Tvoje soubory, nastavení a knihovna zůstanou.
