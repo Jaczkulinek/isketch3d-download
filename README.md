@@ -22,7 +22,9 @@ A desktop 3D editor for game assets on Windows. You draw and pull shapes much li
 
 1. Get `Isketch3D-Setup.exe` from [Releases](https://github.com/Jaczkulinek/isketch3d-download/releases/latest) and run it.
 2. Windows may show a blue “Windows protected your PC” window, because the program has no paid certificate yet. Click **More info → Run anyway**.
-3. Isketch3D is in the Start menu. No administrator rights are needed.
+3. Choose the language and the folder and click **Install**. No administrator rights are needed.
+
+You will then find Isketch3D in the Start menu.
 
 You need Windows 10 or 11 (64-bit) and a graphics card with DirectX 12 or Vulkan.
 

@@ -22,7 +22,9 @@ Desktopový 3D editor herních assetů pro Windows. Kreslíš a vytahuješ tvary
 
 1. V [Releases](https://github.com/Jaczkulinek/isketch3d-download/releases/latest) stáhni `Isketch3D-Setup.exe` a spusť ho.
 2. Windows může ukázat modré okno „Systém Windows ochránil váš počítač“, protože program zatím nemá placený certifikát. Klikni na **Další informace → Přesto spustit**.
-3. Isketch3D najdeš v nabídce Start. Práva správce nejsou potřeba.
+3. Vyber jazyk a složku a klikni na **Instalovat**. Práva správce nejsou potřeba.
+
+Isketch3D pak najdeš v nabídce Start.
 
 Potřebuješ Windows 10 nebo 11 (64 bitů) a grafickou kartu s DirectX 12 nebo Vulkanem.
 
