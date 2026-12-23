@@ -44,7 +44,7 @@ Všechny zkratky ukáže a dovolí změnit **Zobrazení → Klávesové zkratky�
 
 Přetáhni soubor `.fbx`, `.glb`, `.obj` nebo `.stl` do okna, nebo zvol **Soubor → Importovat (fbx, glb, obj, stl)…**
 
-FBX se načte s rozdělením na části, UV, materiály i texturami. Obrázky textur nech ve stejné složce jako model nebo v podsložce `textures`. Když některý chybí, aplikace ho vypíše. Kostry a animace se nenačítají. Z glTF, OBJ a STL se zatím načte jen tvar.
+FBX a glTF se načtou s rozdělením na části, UV, materiály i texturami. Obrázky textur nech ve stejné složce jako model nebo v podsložce `textures`. Když některý chybí, aplikace ho vypíše. Kostry a animace se nenačítají. OBJ přenese také UV, materiály a textury, jen u něj nech jeho soubor `.mtl`. Z STL se načte jen tvar.
 
 ## Co se hodí vědět
 
