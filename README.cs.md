@@ -6,7 +6,7 @@ Desktopový 3D editor herních assetů pro Windows. Kreslíš a vytahuješ tvary
 
 ![Isketch3D](docs/img/app-cs.png)
 
-> **První verze ke stažení se připravuje.** Jakmile bude hotová, objeví se v [Releases](https://github.com/Jaczkulinek/isketch3d-download/releases).
+**[Stáhnout Isketch3D pro Windows](https://github.com/Jaczkulinek/isketch3d-download/releases/latest/download/Isketch3D-Setup.exe)** (asi 20 MB, zdarma)
 
 ## Co umí
 

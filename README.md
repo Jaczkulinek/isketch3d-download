@@ -6,7 +6,7 @@ A desktop 3D editor for game assets on Windows. You draw and pull shapes much li
 
 ![Isketch3D](docs/img/app-en.png)
 
-> **The first download is being prepared.** It will appear in [Releases](https://github.com/Jaczkulinek/isketch3d-download/releases) once it is ready.
+**[Download Isketch3D for Windows](https://github.com/Jaczkulinek/isketch3d-download/releases/latest/download/Isketch3D-Setup.exe)** (about 20 MB, free)
 
 ## What it does
 
